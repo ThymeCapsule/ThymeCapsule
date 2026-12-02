@@ -22,7 +22,7 @@ The work examines how businesses generate cash flow, allocate capital, manage fi
 
 Transaction work focused on offer valuation, deal structure, sponsor and strategic-investor economics, financing and merger implications.
 
-- **TPG / Corpay / BILL** — US$6.0bn take-private; US$63.25 cash offer, TPG / Corpay ownership structure and Corpay's stated 2030 option.
+- **TPG / Corpay / BILL** — US$6.0bn take-private; US$63.25 cash offer, TPG / Corpay ownership structure and Corpay's stated 2030 option. The working integrated transaction model is published, with selected reconciliations completed and the full model audit still outstanding. [Read the case study](https://github.com/ThymeCapsule/investment-banking-portfolio/tree/main/transaction-case-studies/tpg-corpay-bill) · [Open the Excel model](https://github.com/ThymeCapsule/investment-banking-portfolio/blob/main/transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx).
 - **DoorDash / Instacart** — approximately US$17bn stock-and-cash merger; consideration elections, financing, accretion / dilution and regulatory risk.
 - **Intuit / Mailchimp** — US$3.68bn enterprise-value divestiture; carve-out economics and seller equity reinvestment.
 - **Marvell / Lumentum** — US$115bn all-stock AI-connectivity combination; fixed exchange ratio, pro forma ownership and dilution analysis.
