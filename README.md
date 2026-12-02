@@ -34,7 +34,7 @@ Transaction work focused on offer valuation, deal structure, sponsor and strateg
 
 Company valuation and financial-institution analysis using established corporate finance methodologies.
 
-- **Signet Jewelers** — unlevered DCF using Gordon-growth and exit-multiple approaches.
+- **Signet Jewelers** — expanded DCF and integrated forecast framework, including working-capital, capital-return and lease analysis. The v4.1 pre-Q3 FY27 working version has expanded three-statement and QC coverage; guidance reconciliation, full lease / deferred-tax integration and peer-by-peer trading comps remain open. The v4.1 workbook is prepared but not yet published; the portfolio repository currently retains the earlier v3 workbook.
 - **Northern Star Resources** — forecast-period asset NAV analysis.
 - **NatWest Group** — integrated credit, regulatory-capital and excess-return valuation framework; no current per-share valuation published pending further review.
 - **LVMH** — integrated three-statement DCF model developed and undergoing audit; updated workbook publication is pending.
