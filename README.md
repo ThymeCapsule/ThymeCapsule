@@ -10,7 +10,7 @@
 
 Independent financial research and modelling focused on corporate valuation, mergers and acquisitions, financial institutions and corporate credit.
 
-The work examines how businesses generate cash flow, allocate capital, manage financial risk and evaluate strategic financing decisions. Research is grounded in public company disclosures and transaction documents, with analyst assumptions, model status and methodological limitations explicitly identified.
+The work examines how businesses generate cash flow, allocate capital, manage financial risk and evaluate strategic financing decisions. Research is grounded in public company disclosures and transaction documents, with analyst assumptions and methodological limitations explicitly identified.
 
 **Core disciplines:** Financial Modelling · Valuation · M&A Analysis · LBO Frameworks · Corporate Credit · Capital Structure
 
@@ -22,7 +22,7 @@ The work examines how businesses generate cash flow, allocate capital, manage fi
 
 Transaction work focused on offer valuation, deal structure, sponsor and strategic-investor economics, financing and merger implications.
 
-- **TPG / Corpay / BILL** — US$6.0bn take-private; US$63.25 cash offer, TPG / Corpay ownership structure and Corpay's stated 2030 option. The working integrated transaction model is published, with selected reconciliations completed and the full model audit still outstanding. [Read the case study](https://github.com/ThymeCapsule/investment-banking-portfolio/tree/main/transaction-case-studies/tpg-corpay-bill) · [Open the Excel model](https://github.com/ThymeCapsule/investment-banking-portfolio/blob/main/transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx).
+- **TPG / Corpay / BILL** — US$6.0bn take-private; US$63.25 cash offer, TPG / Corpay ownership structure and Corpay's stated 2030 option. The integrated transaction model is published, with selected reconciliations documented. [Read the case study](https://github.com/ThymeCapsule/investment-banking-portfolio/tree/main/transaction-case-studies/tpg-corpay-bill) · [Open the Excel model](https://github.com/ThymeCapsule/investment-banking-portfolio/blob/main/transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx).
 - **DoorDash / Instacart** — approximately US$17bn stock-and-cash merger; consideration elections, financing, accretion / dilution and regulatory risk.
 - **Intuit / Mailchimp** — US$3.68bn enterprise-value divestiture; carve-out economics and seller equity reinvestment.
 - **Marvell / Lumentum** — US$115bn all-stock AI-connectivity combination; fixed exchange ratio, pro forma ownership and dilution analysis.
@@ -34,10 +34,10 @@ Transaction work focused on offer valuation, deal structure, sponsor and strateg
 
 Company valuation and financial-institution analysis using established corporate finance methodologies.
 
-- **Signet Jewelers** — expanded DCF and integrated forecast framework, including working-capital, capital-return and lease analysis. The v4.1 pre-Q3 FY27 working version has expanded three-statement and QC coverage; guidance reconciliation, full lease / deferred-tax integration and peer-by-peer trading comps remain open. The v4.1 workbook is prepared but not yet published; the portfolio repository currently retains the earlier v3 workbook.
+- **Signet Jewelers** — completed DCF valuation and forecast case study, with working-capital, capital-return and lease considerations documented. The public repository contains the Analyst v3 workbook; the case page explains the scope of subsequent analytical development.
 - **Northern Star Resources** — forecast-period asset NAV analysis.
-- **NatWest Group** — integrated credit, regulatory-capital and excess-return valuation framework; no current per-share valuation published pending further review.
-- **LVMH** — integrated three-statement DCF model developed and undergoing audit; updated workbook publication is pending.
+- **NatWest Group** — integrated credit, regulatory-capital and excess-return valuation framework.
+- **LVMH** — integrated three-statement DCF model and supporting valuation analysis.
 
 [OPEN INVESTMENT BANKING & VALUATION PORTFOLIO](https://github.com/ThymeCapsule/investment-banking-portfolio)
 
@@ -72,7 +72,7 @@ This is independent issuer-level analysis, not an internal bank credit rating or
 2. **Establish the evidence base** — Review financial statements, company disclosures, transaction documents and relevant market data.
 3. **Build the analysis** — Develop valuation, forecasting and transaction models.
 4. **Test the conclusions** — Apply sensitivities, scenarios and downside analysis.
-5. **State the limitations** — Distinguish reported data from assumptions and identify model constraints and unresolved items.
+5. **State the limitations** — Distinguish reported data from assumptions and document model constraints.
 
 The objective is to produce transparent, internally consistent and auditable analysis, with conclusions supported by evidence and assumptions.
 
@@ -95,4 +95,4 @@ I welcome professional conversations, thoughtful critique and opportunities to e
 
 ---
 
-<sub>**DISCLAIMER** — This repository contains independent financial research and analytical models prepared for educational and professional development purposes. It does not constitute investment advice, a securities recommendation or a formal valuation opinion. The work is based on publicly available information and reflects the assumptions, status and limitations documented in each project. It does not represent the views of any employer, client or institution.</sub>
+<sub>**DISCLAIMER** — This repository contains independent financial research and analytical models prepared for educational and professional development purposes. It does not constitute investment advice, a securities recommendation or a formal valuation opinion. The work is based on publicly available information and reflects the assumptions and limitations documented in each project. It does not represent the views of any employer, client or institution.</sub>
