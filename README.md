@@ -78,14 +78,26 @@ Financial modelling · Forecasting · Scenario analysis · Sensitivity testing �
 
 ## ANALYTICAL FRAMEWORK
 
-1. **Understand the business** — Assess the business model, industry dynamics and financial drivers.
-2. **Establish the evidence base** — Review financial statements, company disclosures, transaction documents and relevant market data.
-3. **Build the analysis** — Develop valuation, forecasting and transaction models.
-4. **Test the conclusions** — Apply sensitivities, scenarios and downside analysis.
-5. **State the limitations** — Distinguish reported data from assumptions and document model constraints.
+**01 — Business and industry assessment**  
+Evaluate the business model, competitive position, operating drivers, industry structure and relevant strategic considerations.
 
-The objective is to produce transparent, internally consistent and auditable analysis, with conclusions supported by evidence and assumptions.
+**02 — Financial and market evidence**  
+Establish a traceable evidence base using reported financial statements, company disclosures, transaction documentation and relevant market data. Reconcile periods, definitions and reporting bases before drawing comparisons.
 
+**03 — Forecasting and valuation**  
+Translate operating assumptions into financial forecasts and apply appropriate valuation methodologies. Link model outputs to clearly identified drivers and document material assumptions.
+
+**04 — Transaction and financing analysis**  
+Assess transaction structure, sources and uses, capitalisation, funding requirements and potential effects on ownership, earnings and cash flow, where relevant to the case.
+
+**05 — Sensitivity, risk and quality control**  
+Test key assumptions through scenarios and sensitivities; review model integrity, accounting consistency and output reconciliation; identify the factors that could materially change the conclusion.
+
+**06 — Conclusions and limitations**  
+Present findings in proportion to the available evidence. Distinguish reported information from analyst assumptions, disclose unresolved items and avoid implying precision beyond the underlying data.
+
+The framework is designed to make each analysis traceable from source evidence and assumptions through to model outputs and conclusions.
+ 
 ## TECHNICAL CAPABILITIES
 
 | Area | Capabilities |
