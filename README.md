@@ -5,14 +5,14 @@
 # THYME CAPSULE RESEARCH
 
 <p align="center">
-  <strong>CORPORATE FINANCE · INVESTMENT BANKING · CAPITAL MARKETS</strong>
+  <strong>INVESTMENT BANKING · CORPORATE FINANCE · CAPITAL MARKETS</strong>
 </p>
 
-Independent financial research and modelling focused on corporate valuation, mergers and acquisitions, financial institutions and corporate credit.
+Independent financial research and modelling across mergers and acquisitions, corporate valuation, financial institutions and credit.
 
-The work examines how businesses generate cash flow, allocate capital, manage financial risk and evaluate strategic financing decisions. Research is grounded in public company disclosures and transaction documents, with analyst assumptions and methodological limitations explicitly identified.
+The research focuses on the financial drivers behind business performance and transaction decisions — from cash-flow generation and capital allocation to valuation, financing structures and risk. Analysis is developed from public disclosures and transaction documentation, with assumptions, source evidence and limitations made explicit.
 
-**Core disciplines:** Financial Modelling · Valuation · M&A Analysis · LBO Frameworks · Corporate Credit · Capital Structure
+**Research focus:** M&A · Financial Modelling · Valuation · Capital Structure · Credit Analysis · Financial Institutions
 
 ---
 
