@@ -111,7 +111,7 @@ The framework is designed to make each analysis traceable from source evidence a
 
 ## PROFESSIONAL CONTACT
 
-I welcome professional conversations, thoughtful critique and opportunities to exchange perspectives on corporate finance, investment banking and financial markets.
+For professional enquiries, research discussions or opportunities across corporate finance, investment banking and financial markets, please feel free to get in touch.
 
 **LinkedIn:** [Bhagya M.](https://www.linkedin.com/in/bhagya-m-918929385/)  
 **Email:** [bhagya.mahantesh14@gmail.com](mailto:bhagya.mahantesh14@gmail.com)
