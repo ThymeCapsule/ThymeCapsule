@@ -20,37 +20,37 @@ The work examines how businesses generate cash flow, allocate capital, manage fi
 
 ### 01 / M&A AND TRANSACTION ANALYSIS
 
-Transaction work focused on offer valuation, deal structure, sponsor and strategic-investor economics, financing and merger implications.
+Analysis of announced and proposed transactions, with emphasis on consideration, valuation, deal structure, financing and pro forma implications.
 
-- **TPG / Corpay / BILL** — US$6.0bn take-private; US$63.25 cash offer, TPG / Corpay ownership structure and Corpay's stated 2030 option. The integrated transaction model is published, with selected reconciliations documented. [Read the case study](https://github.com/ThymeCapsule/investment-banking-portfolio/tree/main/transaction-case-studies/tpg-corpay-bill) · [Open the Excel model](https://github.com/ThymeCapsule/investment-banking-portfolio/blob/main/transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx).
-- **DoorDash / Instacart** — approximately US$17bn stock-and-cash merger; consideration elections, financing, accretion / dilution and regulatory risk.
-- **Intuit / Mailchimp** — US$3.68bn enterprise-value divestiture; carve-out economics and seller equity reinvestment.
-- **Marvell / Lumentum** — US$115bn all-stock AI-connectivity combination; fixed exchange ratio, pro forma ownership and dilution analysis.
-- **Frasers Group / Accent Group** — takeover valuation and preliminary accretion / dilution analysis.
+- **TPG / Corpay / BILL** — US$6.0bn take-private. Examines the US$63.25-per-share cash offer, transaction structure, ownership arrangements and Corpay's stated 2030 option. A transaction model is published, with selected reconciliations and limitations documented. [Read the case study](https://github.com/ThymeCapsule/investment-banking-portfolio/tree/main/transaction-case-studies/tpg-corpay-bill) · [Open the Excel model](https://github.com/ThymeCapsule/investment-banking-portfolio/blob/main/transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx).
+- **DoorDash / Instacart** — approximately US$17bn stock-and-cash merger. Focuses on consideration elections, financing, pro forma ownership, accretion / dilution and regulatory considerations.
+- **Intuit / Mailchimp** — US$3.68bn enterprise-value divestiture. Examines carve-out economics, transaction structure and seller equity reinvestment.
+- **Marvell / Lumentum** — announced all-stock AI-connectivity combination. Focuses on the fixed exchange ratio, pro forma ownership, dilution and strategic rationale.
+- **Frasers Group / Accent Group** — on-market takeover offer. Examines offer valuation, ownership, acquisition accounting, financing requirements and illustrative accretion / dilution. The model remains in development, with outstanding source and accounting controls disclosed.
 
 [OPEN TRANSACTION CASE STUDIES](https://github.com/ThymeCapsule/investment-banking-portfolio/tree/main/transaction-case-studies)
 
 ### 02 / CORPORATE VALUATION AND FINANCIAL INSTITUTIONS
 
-Company valuation and financial-institution analysis using established corporate finance methodologies.
+Company-level valuation and financial-institution analysis, applying methodologies appropriate to each business model and sector.
 
-- **Signet Jewelers** — completed DCF valuation and forecast case study, with working-capital, capital-return and lease considerations documented. The public repository contains the Analyst v3 workbook; the case page explains the scope of subsequent analytical development.
-- **Northern Star Resources** — forecast-period asset NAV analysis.
-- **NatWest Group** — integrated credit, regulatory-capital and excess-return valuation framework.
-- **LVMH** — integrated three-statement DCF model and supporting valuation analysis.
+- **Signet Jewelers** — DCF valuation and forecast analysis, incorporating working capital, capital returns and lease considerations. The published repository contains the Analyst v3 workbook; subsequent analytical development is described separately on the case page.
+- **Northern Star Resources** — forecast-period asset NAV analysis, linking operating assumptions to asset-level valuation.
+- **NatWest Group** — financial-institution analysis covering credit, regulatory capital and an excess-return valuation framework.
+- **LVMH** — three-statement forecasting and DCF valuation, supported by operating assumptions and financial analysis.
 
 [OPEN INVESTMENT BANKING & VALUATION PORTFOLIO](https://github.com/ThymeCapsule/investment-banking-portfolio)
 
 ### 03 / CORPORATE CREDIT AND BANKING
 
-Public-disclosure-based credit analysis across luxury goods and natural resources, including LVMH, Richemont and BHP.
+Public-disclosure-based issuer analysis across luxury goods and natural resources, including LVMH, Richemont and BHP.
 
-- Issuer financial profiles, operating performance and cash-flow analysis
-- Leverage, liquidity, debt-service and refinancing assessment
-- Downside assumptions and credit sensitivities
-- Comparative issuer assessment and source documentation
+- Financial performance, business risk and cash-flow assessment
+- Leverage, liquidity, debt-service capacity and refinancing analysis
+- Downside scenarios and credit sensitivities
+- Comparative issuer analysis and source documentation
 
-This is independent issuer-level analysis, not an internal bank credit rating or an IFRS 9 expected-credit-loss model.
+The work is independent issuer-level analysis. It is not presented as an internal bank credit rating or a completed IFRS 9 expected-credit-loss model.
 
 [OPEN CORPORATE CREDIT RISK ANALYSIS](https://github.com/ThymeCapsule/banking-credit-risk-analytics)
 
