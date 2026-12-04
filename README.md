@@ -100,13 +100,14 @@ The framework is designed to make each analysis traceable from source evidence a
  
 ## TECHNICAL CAPABILITIES
 
-| Area | Capabilities |
+| Discipline | Methods and tools |
 |---|---|
-| **Financial Modelling** | Three-statement forecasting, DCF, merger and LBO frameworks, scenario and sensitivity analysis |
-| **Valuation** | Trading comparables, precedent transactions, asset-based valuation and residual income |
-| **Credit Analysis** | Leverage, liquidity, debt-service capacity, credit risk and capital analysis |
-| **Data Analysis** | Python, R and financial data analysis |
-| **Analytical Reporting** | Microsoft Excel, financial research and analytical reporting |
+| **Financial Statement Analysis** | Historical performance analysis, three-statement forecasting, working-capital analysis and cash-flow assessment |
+| **Transaction Modelling** | M&A consideration analysis, sources and uses, pro forma ownership, purchase-price allocation frameworks and accretion / dilution |
+| **Valuation** | Discounted cash flow, trading comparables, precedent transactions, asset-based valuation and residual income |
+| **Credit and Financial Institutions** | Leverage and liquidity assessment, debt-service capacity, credit risk, regulatory capital and funding analysis |
+| **Financial Modelling and Data** | Microsoft Excel, Python and R for model development, data analysis, scenario testing and sensitivity analysis |
+| **Research and Reporting** | Public-disclosure research, transaction-document review, source documentation and analytical reporting |
 
 ## PROFESSIONAL CONTACT
 
