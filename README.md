@@ -56,15 +56,25 @@ This is independent issuer-level analysis, not an internal bank credit rating or
 
 ---
 
-## RESEARCH COVERAGE
+## RESEARCH DIVISIONS
 
-| Area | Research focus |
-|---|---|
-| **M&A and Corporate Finance** | Offer valuation, sources & uses, merger economics, accretion / dilution, LBO frameworks and transaction structure |
-| **Corporate Valuation** | DCF, trading comparables, precedent transactions, asset valuation and residual income |
-| **Banking and Credit** | Corporate credit risk, impairment analysis, regulatory capital, liquidity and capital adequacy |
-| **Capital Markets** | Debt financing, fixed income, bond valuation, funding structures and interest-rate risk |
-| **Quantitative Research** | Financial modelling, forecasting, scenario analysis, sensitivity testing, Python and R |
+**01 — Valuation & Corporate Finance**  
+DCF · Asset NAV · Residual income · Financial statement analysis · M&A and transaction analysis
+
+---
+
+**02 — Banking & Credit**  
+Bank business models · Credit risk · Provisioning · Lending · Financial institutions
+
+---
+
+**03 — Capital Markets**  
+Equity markets · Debt issuance · Fixed income · Funding structures · Securities
+
+---
+
+**04 — Quantitative Finance**  
+Financial modelling · Forecasting · Scenario analysis · Sensitivity testing · Data-driven research
 
 ## ANALYTICAL FRAMEWORK
 
